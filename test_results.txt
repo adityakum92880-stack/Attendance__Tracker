@@ -1,0 +1,10 @@
+test_boundaries (test_tracker.TrackerTests.test_boundaries) ... ok
+test_object (test_tracker.TrackerTests.test_object) ... ok
+test_recovery (test_tracker.TrackerTests.test_recovery) ... ok
+test_uploaded_data (test_tracker.TrackerTests.test_uploaded_data) ... ok
+test_validation (test_tracker.TrackerTests.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

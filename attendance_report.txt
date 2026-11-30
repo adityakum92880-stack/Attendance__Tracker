@@ -1,0 +1,33 @@
+ATTENDANCE REPORT
+Generated on: 30-11-2026 17:05
+Minimum required attendance: 75%
+============================================================
+CTP - Computational Thinking and Programming
+  Held: 20, Attended: 18, Percentage: 90.0%
+  Status: SAFE
+  Advice: You can miss up to 4 more class(es) and stay at 75% or above.
+
+MATH - Engineering Mathematics
+  Held: 20, Attended: 15, Percentage: 75.0%
+  Status: WARNING
+  Advice: You are at the limit. Do not miss the next class.
+
+PHY - Engineering Physics
+  Held: 20, Attended: 13, Percentage: 65.0%
+  Status: SHORTAGE
+  Advice: Attend the next 8 classes without a break to reach 75%.
+
+ENG - Communication Skills
+  Held: 20, Attended: 16, Percentage: 80.0%
+  Status: SAFE
+  Advice: You can miss up to 1 more class(es) and stay at 75% or above.
+
+EVS - Environmental Studies
+  Held: 20, Attended: 17, Percentage: 85.0%
+  Status: SAFE
+  Advice: You can miss up to 2 more class(es) and stay at 75% or above.
+
+============================================================
+Overall attendance: 79.0% (79/100)
+Best subject   : Computational Thinking and Programming
+Weakest subject: Engineering Physics

@@ -1,0 +1,86 @@
+
+========= SMART ATTENDANCE TRACKER =========
+1. Add a subject
+2. Mark attendance for a day
+3. View subject-wise summary
+4. Shortage alerts and advice
+5. Attendance chart
+6. Overall summary
+7. Generate report file
+8. Change minimum attendance %
+9. What-if planner
+10. Search subjects
+11. Data interpretation dashboard
+0. Exit
+Enter your choice: 
+Code   Subject                                  Held  Attended  Percent  Status
+----------------------------------------------------------------------------------
+CTP    Computational Thinking and Programming     20        18   90.00%  SAFE
+MATH   Engineering Mathematics                    20        15   75.00%  WARNING
+PHY    Engineering Physics                        20        13   65.00%  SHORTAGE
+ENG    Communication Skills                       20        16   80.00%  SAFE
+EVS    Environmental Studies                      20        17   85.00%  SAFE
+
+Attendance chart (each # = 5%)
+------------------------------------------------------------------------
+CTP    |##################--| 90.00%
+MATH   |###############-----| 75.00%
+PHY    |#############-------| 65.00%
+ENG    |################----| 80.00%
+EVS    |#################---| 85.00%
+
+Overall summary
+------------------------------------------------------------------------
+Total classes held     : 100
+Total classes attended : 79
+Overall attendance     : 79.0%
+Best subject           : Computational Thinking and Programming (90.0%)
+Weakest subject        : Engineering Physics (65.0%)
+Status distribution:
+SAFE: 3 | CTP, ENG, EVS
+WARNING: 1 | MATH
+SHORTAGE: 1 | PHY
+NO DATA: 0 | -
+Subjects needing attention: MATH, PHY
+CTP: +15.00 percentage points from target
+MATH: +0.00 percentage points from target
+PHY: -10.00 percentage points from target
+ENG: +5.00 percentage points from target
+EVS: +10.00 percentage points from target
+
+Alerts (minimum required = 75%)
+------------------------------------------------------------------------
+1. [SHORTAGE] Engineering Physics - 65.0%
+    Attend the next 8 classes without a break to reach 75%.
+2. [WARNING] Engineering Mathematics - 75.0%
+    You are at the limit. Do not miss the next class.
+
+========= SMART ATTENDANCE TRACKER =========
+1. Add a subject
+2. Mark attendance for a day
+3. View subject-wise summary
+4. Shortage alerts and advice
+5. Attendance chart
+6. Overall summary
+7. Generate report file
+8. Change minimum attendance %
+9. What-if planner
+10. Search subjects
+11. Data interpretation dashboard
+0. Exit
+Enter your choice: Report saved in /mnt/data/milestone2/attendance_report.txt
+
+========= SMART ATTENDANCE TRACKER =========
+1. Add a subject
+2. Mark attendance for a day
+3. View subject-wise summary
+4. Shortage alerts and advice
+5. Attendance chart
+6. Overall summary
+7. Generate report file
+8. Change minimum attendance %
+9. What-if planner
+10. Search subjects
+11. Data interpretation dashboard
+0. Exit
+Enter your choice: Thank you. Goodbye!
